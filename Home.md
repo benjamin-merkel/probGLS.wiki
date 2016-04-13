@@ -1,6 +1,6 @@
     # ###################################################################
-    # # How to use probGLS package with different logger brands 
-    # # made by Benjamin Merkel, February 2016
+    # How to use probGLS package with different logger brands 
+    # made by Benjamin Merkel, February 2016
     # ###################################################################
     
     
@@ -27,22 +27,22 @@
     # this package depends on the packages:
     # GeoLight, raster, sp, geosphere, ncdf4 and maps 
     library(probGLS) 
+        
+    #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    # BRAND Lotek -----------------------
+    #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     
-#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# BRAND Lotek -----------------------
-#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    # load twilight events 
+    lotek <- read.csv('daylogfile')
+    trn <- lotek_to_dataframe(date    = as.Date(strptime(lotek$TimeS,"%d/%m/%y")),
+                              sunrise = as.character(lotek$Sunrise),
+                              sunset  = as.character(lotek$Sunset),
+                              TRLat   = lotek$TRLat,
+                              TRLon   = lotek$TRLon)
 
-# load twilight events 
-lotek <- read.csv('daylogfile')
-trn <- lotek_to_dataframe(date    = as.Date(strptime(lotek$TimeS,"%d/%m/%y")),
-                          sunrise = as.character(lotek$Sunrise),
-                          sunset  = as.character(lotek$Sunset),
-                          TRLat   = lotek$TRLat,
-                          TRLon   = lotek$TRLon)
-
-# load activity file
-act           <- read.csv('basiclogfile')
-act$dtime     <- as.POSIXct(strptime(act[,1], format = "%H:%M:%S %d/%m/%y"),tz='UTC') # datetime object needs to be POSIXct in UTC and must be called 'dtime'
+    # load activity file
+    act           <- read.csv('basiclogfile')
+    act$dtime     <- as.POSIXct(strptime(act[,1], format = "%H:%M:%S %d/%m/%y"),tz='UTC') # datetime object needs to be POSIXct in UTC and must be called 'dtime'
 act$wetdry    <- act$WetDryState # wet dry data column must be called 'wetdry'
 act           <- act[!is.na(act$dtime),]
 
