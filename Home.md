@@ -1,7 +1,7 @@
-###################################################################
-# How to use probGLS package with different logger brands 
-# made by Benjamin Merkel, February 2016
-###################################################################
+# ###################################################################
+# # How to use probGLS package with different logger brands 
+# # made by Benjamin Merkel, February 2016
+# ###################################################################
 
 
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
