@@ -1,12 +1,12 @@
-# ###################################################################
-# # How to use probGLS package with different logger brands 
-# # made by Benjamin Merkel, February 2016
-# ###################################################################
-
-
-#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# download environmental data -------
-#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    # ###################################################################
+    # # How to use probGLS package with different logger brands 
+    # # made by Benjamin Merkel, February 2016
+    # ###################################################################
+    
+    
+    #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    # download environmental data -------
+    #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 # download yearly NetCDF files for (replace YEAR with appropriate number): 
 # daily mean SST                   -> 'sst.day.mean.YEAR.v2.nc'
