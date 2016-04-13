@@ -7,27 +7,27 @@
     #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     # download environmental data -------
     #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-# download yearly NetCDF files for (replace YEAR with appropriate number): 
-# daily mean SST                   -> 'sst.day.mean.YEAR.v2.nc'
-# daily SST error                  -> 'sst.day.err.YEAR.v2.nc'
-# daily mean sea ice concentration -> 'icec.day.mean.YEAR.v2.nc'
-
-# from:
-# http://www.esrl.noaa.gov/psd/data/gridded/data.noaa.oisst.v2.highres.html
-# and place all into the same folder
-
-# Also, download the land mask file: 'lsmask.oisst.v2.nc' from the same directory 
-# and place it in the same folder as all the other NetCDF files
-
-#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-# load package ----------------------
-#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-# this package depends on the packages:
-# GeoLight, raster, sp, geosphere, ncdf4 and maps 
-library(probGLS) 
-
+    
+    # download yearly NetCDF files for (replace YEAR with appropriate number): 
+    # daily mean SST                   -> 'sst.day.mean.YEAR.v2.nc'
+    # daily SST error                  -> 'sst.day.err.YEAR.v2.nc'
+    # daily mean sea ice concentration -> 'icec.day.mean.YEAR.v2.nc'
+    
+    # from:
+    # http://www.esrl.noaa.gov/psd/data/gridded/data.noaa.oisst.v2.highres.html
+    # and place all into the same folder
+    
+    # Also, download the land mask file: 'lsmask.oisst.v2.nc' from the same directory 
+    # and place it in the same folder as all the other NetCDF files
+    
+    #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    # load package ----------------------
+    #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    
+    # this package depends on the packages:
+    # GeoLight, raster, sp, geosphere, ncdf4 and maps 
+    library(probGLS) 
+    
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # BRAND Lotek -----------------------
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
