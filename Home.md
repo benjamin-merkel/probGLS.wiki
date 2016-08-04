@@ -101,7 +101,7 @@ load twilight events
 trn           <- trn_to_dataframe('trnfile') 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-# if no trn file available load luxfile and use twilightCalc function from the GeoLight library 
+if no trn file available load luxfile and use twilightCalc function from the GeoLight library 
 
 
 load activity file
