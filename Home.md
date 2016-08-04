@@ -126,8 +126,8 @@ sen           <- sst_deduction(datetime = td$dtime, temp = td[,4], temp.range = 
 
 ---------------------- run prob_algorithm ---------------
 
-twilight error distribution estimation 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+# twilight error distribution estimation 
 tw            <- twilight_error_estimation()
 
 # see ?prob_algorithm for details
