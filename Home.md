@@ -1,8 +1,8 @@
 # How to use the probGLS package with different logger brands 
 made by Benjamin Merkel, August 2016
 
-
-
+ 
+ 
 ---------------------- download environmental data -------
 
 download yearly NetCDF files for (replace YEAR with appropriate number): 
