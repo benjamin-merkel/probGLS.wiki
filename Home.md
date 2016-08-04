@@ -1,4 +1,5 @@
-# How to use probGLS package with different logger brands 
+# How to use the probGLS package 
+# with different logger brands 
 made by Benjamin Merkel, August 2016
 
 
