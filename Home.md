@@ -6,9 +6,9 @@ made by Benjamin Merkel, August 2016
 ---------------------- download environmental data -------
 
 download yearly NetCDF files for (replace YEAR with appropriate number): 
-daily mean SST                   -> 'sst.day.mean.YEAR.v2.nc'
-daily SST error                  -> 'sst.day.err.YEAR.v2.nc'
-daily mean sea ice concentration -> 'icec.day.mean.YEAR.v2.nc'
+* daily mean SST                   -> 'sst.day.mean.YEAR.v2.nc'
+* daily SST error                  -> 'sst.day.err.YEAR.v2.nc'
+* daily mean sea ice concentration -> 'icec.day.mean.YEAR.v2.nc'
 
 from:
 http://www.esrl.noaa.gov/psd/data/gridded/data.noaa.oisst.v2.highres.html
